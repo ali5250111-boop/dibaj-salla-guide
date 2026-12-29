@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>دليل استخدام ثيم ديباج — Dibaj Salla Theme Guide</title>
+  <meta name="description" content="دليل التثبيت والتخصيص والدعم الفني لثيم ديباج للأزياء والعباءات الفاخرة على منصة سلة." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #2b1b24;
+      --primary-deep: #1e1118;
+      --accent: #b8935a;
+      --bg: #f7f4ef;
+      --card: #fffefc;
+      --fg: #1c1318;
+      --muted: #76646d;
+      --line: rgba(28, 19, 24, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.85;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary-deep), var(--primary));
+      color: #fffefc;
+      padding: 3.5rem 1.5rem 3rem;
+      text-align: center;
+      border-bottom: 3px solid var(--accent);
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.9rem;
+      border: 1px solid rgba(184, 147, 90, 0.55);
+      border-radius: 999px;
+      color: #f3dfb8;
+      font-size: 0.85rem;
+      margin-bottom: 0.75rem;
+    }
+    header h1 { margin: 0 0 0.5rem; font-size: clamp(1.9rem, 4vw, 2.75rem); font-weight: 800; }
+    header p { margin: 0 auto; max-width: 680px; color: rgba(255, 254, 252, 0.86); font-size: 1.05rem; }
+    nav.toc {
+      max-width: 960px;
+      margin: -1.4rem auto 2rem;
+      padding: 0.9rem 1.25rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem 1.1rem;
+      box-shadow: 0 10px 30px rgba(43, 27, 36, 0.07);
+    }
+    nav.toc a { color: var(--primary); text-decoration: none; font-weight: 700; font-size: 0.95rem; }
+    nav.toc a:hover { color: var(--accent); }
+    main { max-width: 960px; margin: 0 auto; padding: 0 1.25rem 4rem; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 1.75rem 1.9rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 16px rgba(43, 27, 36, 0.04);
+    }
+    h2 { margin-top: 0; color: var(--primary); font-size: 1.4rem; border-bottom: 1px solid var(--line); padding-bottom: 0.5rem; }
+    h3 { color: var(--primary); font-size: 1.1rem; margin: 1.25rem 0 0.4rem; }
+    ul, ol { padding-inline-start: 1.35rem; }
+    li { margin-bottom: 0.45rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .card {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+    }
+    .card b { display: block; color: var(--primary); margin-bottom: 0.25rem; }
+    .tip {
+      background: #f5efe3;
+      border-inline-start: 4px solid var(--accent);
+      padding: 0.9rem 1.1rem;
+      border-radius: 10px;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+    .support-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--primary);
+      color: #fffefc;
+      padding: 1.4rem 1.6rem;
+      border-radius: 14px;
+    }
+    .support-box a {
+      display: inline-block;
+      background: var(--accent);
+      color: #1e1118;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 0.6rem 1.25rem;
+      border-radius: 10px;
+    }
+    .en { direction: ltr; text-align: left; }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem 3rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="badge">دليل التاجر الرسمي · الإصدار 1.0.0</span>
+    <h1>ثيم ديباج (Dibaj) للأزياء والعباءات</h1>
+    <p>ثيم فاخر مخصص لمتاجر العباءات والأزياء والجلابيات على منصة سلة — يجمع بين فيديو الواجهة السينمائي، وتباين الألوان المدروس، و١١ قسمًا متخصصًا ترتبط مباشرة بمنتجات وتصنيفات متجرك الحقيقية.</p>
+  </header>
+
+  <nav class="toc" aria-label="أقسام الدليل">
+    <a href="#install">١. التثبيت والتفعيل</a>
+    <a href="#settings">٢. إعدادات الهوية والألوان</a>
+    <a href="#sections">٣. أقسام الصفحة الرئيسية</a>
+    <a href="#product">٤. صفحة المنتج والمقاسات</a>
+    <a href="#faq">٥. أسئلة شائعة</a>
+    <a href="#support">٦. الدعم الفني</a>
+    <a href="#english">English Guide</a>
+  </nav>
+
+  <main>
+    <section id="install">
+      <h2>١. التثبيت والتفعيل السريع</h2>
+      <ol>
+        <li>من لوحة تحكم متجرك في سلة، انتقل إلى <strong>المظهر ← متجر الثيمات</strong> وابحث عن <strong>ديباج</strong> ثم اضغط <strong>تثبيت</strong>.</li>
+        <li>بعد التثبيت، اضغط <strong>تفعيل الثيم</strong> ثم افتح <strong>تخصيص الثيم</strong> لتعديل الإعدادات والمكونات.</li>
+        <li>أضف منتجاتك الحقيقية وتصنيفاتك (مثل: عباءات يومية، عباءات مناسبات، جلابيات، طرح ونقابات)؛ سيعرض الثيم منتجات متجرك الحقيقية تلقائيًا دون أي منتجات وهمية.</li>
+      </ol>
+      <div class="tip"><strong>ملاحظة مهمة:</strong> يعمل الثيم تلقائيًا على منع تكرار المنتجات بين قسم «مجموعة الموسم» وقسم «تسوّقي حسب القماش» حتى تظهر الصفحة الرئيسية غنية ومتنوعة للعميلة.</div>
+    </section>
+
+    <section id="settings">
+      <h2>٢. إعدادات الهوية والألوان والهيدر والفوتر</h2>
+      <div class="grid">
+        <div class="card"><b>لوحة ألوان عالية التباين</b>يعتمد الثيم على الأرجواني الداكن (#2B1B24) والعاجي الحريري (#F7F4EF) والذهبي الشامبين (#B8935A) لضمان وضوح كامل للأزرار والنصوص دون تأثر بالألوان الفاتحة.</div>
+        <div class="card"><b>٣ تصاميم للهيدر</b>أتيليه (الشعار والقائمة في سطر واحد)، بوتيك (سطران مع شريط بحث)، أو بسيط (قائمة جانبية) مع إمكانية تفعيل شريط الإعلانات العلوي.</div>
+        <div class="card"><b>فوتر متكامل ونظيف</b>يعرض اسم متجرك الرسمي وروابط المتجر والأقسام ونموذج الاشتراك في النشرة البريدية بدون أي نصوص تجريبية.</div>
+        <div class="card"><b>الالتزام بخط المتجر</b>تستخدم الشارات والأسعار ومعلومات المنتج خط متجرك المعتمد في سلة لتناسق بصري كامل على الجوال وسطح المكتب.</div>
+      </div>
+    </section>
+
+    <section id="sections">
+      <h2>٣. أقسام الصفحة الرئيسية المتخصصة (١١ قسمًا)</h2>
+      <ul>
+        <li><strong>الهيرو السينمائي (فيديو واقعي):</strong> يعرض فيديو واقعي للأزياء والعباءات مع طبقة تباين داكنة لضمان وضوح العنوان وأزرار الإجراء، ويمكنك استبداله بفيديو أو صورة خاصة بمتجرك.</li>
+        <li><strong>أقسام الأزياء والعباءات:</strong> بطاقات مقوسة أنيقة مرتبطة مباشرة بتصنيفات متجرك الحقيقية.</li>
+        <li><strong>مجموعة الموسم (الأكثر حضورًا):</strong> شبكة منتجات حقيقية مع زر إضافة سريعة للسلة والمفضلة ورابط «عرض الكل» نحو صفحة المنتجات.</li>
+        <li><strong>تسوّقي حسب القماش:</strong> تصفية تفاعلية للمنتجات حسب القماش (كريب ملكي، حرير، لينن، مناسبات) مع منع تلقائي لتكرار المنتجات المعروضة أعلى الصفحة.</li>
+        <li><strong>حكاية النسيج:</strong> قسم تحريري يعرض جودة الأقمشة والحياكة وإحصاءات الثقة في متجرك.</li>
+        <li><strong>تفاصيل القطعة (إطلالة الموسم):</strong> إبراز قطعة مميزة بتفاصيل الخامة والقَصّة والعناية.</li>
+        <li><strong>إطلالات لكل مناسبة:</strong> تبويبات تفاعلية (إطلالة يومية، دوام ورسميات، سهرات ومناسبات) مرتبطة بأقسام المتجر.</li>
+        <li><strong>تنسيق الإطلالة الكاملة:</strong> تشجيع العميلة على إضافة العباءة مع الطرحة أو القطعة المكملة بسلاسة.</li>
+        <li><strong>مقياس الثقل والانسيابية:</strong> مقارنة بصرية لثقل الخامة وانسيابية القطع لمساعدة العميلة في القرار.</li>
+        <li><strong>دليل المقاسات والعناية:</strong> مساعدة العميلة في اختيار الطول والمقاس المناسب (٥٢–٦٠) وإرشادات الغسيل.</li>
+        <li><strong>ضمانات المتجر:</strong> شريط مزايا الثقة (أقمشة منتقاة، مقاسات دقيقة، تغليف فاخر، شحن سريع).</li>
+      </ul>
+    </section>
+
+    <section id="product">
+      <h2>٤. صفحة المنتج وتجربة الشراء</h2>
+      <ul>
+        <li>معرض صور واضح ومتجاوب مع أزرار مشاركة ومفضلة متناسقة بدون حدود مزدوجة.</li>
+        <li>صندوق إضافة للسلة ومحدد كمية محاذٍ بعناية على الجوال وسطح المكتب.</li>
+        <li>لوحة «تفاصيل القماش والتصميم» تعرض معلومات الخامة والقَصّة والعناية وتغليف الهدايا ومنتجات التنسيق المكملة.</li>
+        <li>تنقية تلقائية لبيانات المنتج الوصفية لضمان عدم ظهور أي رموز برمجية غير مقروءة.</li>
+      </ul>
+    </section>
+
+    <section id="faq">
+      <h2>٥. أسئلة شائعة</h2>
+      <h3>كيف أغيّر فيديو الهيرو إلى صورة ثابتة؟</h3>
+      <p>من <strong>تخصيص الثيم ← مكونات الصفحة الرئيسية ← الهيرو</strong> يمكنك إيقاف خيار الفيديو ورفع صورة الواجهة الخاصة بمتجرك.</p>
+      <h3>لماذا لا تتكرر المنتجات بين قسم «مجموعة الموسم» وقسم «تسوّقي حسب القماش»؟</h3>
+      <p>تم بناء آلية ذكية لمنع التكرار تلقائيًا في الصفحة الرئيسية؛ وعند إضافة ٨ منتجات أو أكثر سيمتلئ القسمان بتشكيلة متنوعة دون تكرار.</p>
+    </section>
+
+    <section id="support">
+      <h2>٦. الدعم الفني والتحديثات</h2>
+      <div class="support-box">
+        <div>
+          <strong>هل تحتاج مساعدة في ضبط متجرك على ثيم ديباج؟</strong><br />
+          نرد على جميع استفسارات التجار خلال ٢٤ ساعة عمل.
+        </div>
+        <a href="mailto:ali5250111@gmail.com">راسل الدعم: ali5250111@gmail.com</a>
+      </div>
+    </section>
+
+    <section id="english" class="en">
+      <h2>English Quick Guide — Dibaj Salla Theme</h2>
+      <p><strong>Dibaj</strong> is a luxury fashion &amp; abayas Twilight theme for Salla, designed with a realistic runway hero video, contrast-locked mulberry charcoal &amp; silk ivory palette, and 11 dedicated sections bound directly to your store's real products and categories.</p>
+      <ul>
+        <li><strong>Install:</strong> Salla Dashboard → Appearance → Theme Store → Search for <em>Dibaj</em> → Install &amp; Activate.</li>
+        <li><strong>Customize:</strong> Open Theme Customizer to choose between 3 header layouts, adjust accent color, toggle the hero video, and arrange the 11 fashion sections.</li>
+        <li><strong>Smart Deduplication:</strong> Products shown in the Season Collection are automatically excluded from the Fabric Filter section below.</li>
+        <li><strong>Support:</strong> <a href="mailto:ali5250111@gmail.com">ali5250111@gmail.com</a> (response within 24 hours).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Ali Al-Qarni · جميع الحقوق محفوظة — دليل ثيم ديباج لمنصة سلة
+  </footer>
+</body>
+</html>
